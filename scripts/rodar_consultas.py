@@ -21,7 +21,7 @@ def main() -> None:
         pergunta = next((l[3:].strip() for l in sql.splitlines() if l.startswith("--")), "")
         df = con.execute(sql).df()
         saida = RAIZ / "resultados" / arquivo.with_suffix(".md").name
-        saida.write_text(f"# {arquivo.stem}\n\n**{pergunta}**\n\n{df.to_markdown(index=False)}\n")
+        saida.write_text(f"# {arquivo.stem}\n\n**{pergunta}**\n\n{df.to_markdown(index=False, floatfmt=".2f")}\n")
         print(f"✔ {arquivo.name}: {len(df)} linha(s)")
 
 

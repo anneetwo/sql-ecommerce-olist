@@ -47,10 +47,17 @@ Os resultados de cada consulta ficam em [`resultados/`](resultados/).
 
 ## 💡 Principais achados e recomendações
 
-<!-- Preencha com os números reais depois de rodar `python scripts/rodar_consultas.py` -->
+Números obtidos rodando as consultas sobre a base completa (96.478 pedidos, R$ 15,4 milhões em receita, ticket médio de R$ 159,83).
 
 | Achado | Recomendação |
 |---|---|
+| **97% dos clientes compraram uma única vez**; só 3% voltaram (consulta 5) | Retenção é o maior espaço de crescimento: régua de e-mail pós-entrega e cupom de 2ª compra |
+| **Atraso derruba a nota de 4,28 para 2,55**, e 54,6% dos pedidos atrasados recebem nota 1 ou 2, contra 9,5% no prazo (consulta 8) | Prometer prazos mais realistas e avisar o cliente antes que o atraso aconteça |
+| **Nordeste concentra os atrasos**: AL (23,9% dos pedidos), MA (19,7%), PI (16%) e CE (15,3%) (consulta 9) | Revisar transportadoras e prazos estimados para essas rotas |
+| **18% dos vendedores (532) geram 80% da receita** (consulta 11) | Programa de relacionamento para os vendedores-chave e acompanhamento do risco de perdê-los |
+| **75% dos pedidos são no cartão**, em média em 3,5 parcelas, com ticket maior que boleto (R$ 163 vs R$ 145) (consulta 10) | Destacar parcelamento sem juros em produtos de ticket alto |
+
+---|---|
 | _% de clientes que compram só uma vez (consulta 5)_ | |
 | _Nota média com atraso vs no prazo (consulta 8)_ | |
 | _Estados com mais atraso (consulta 9)_ | |
